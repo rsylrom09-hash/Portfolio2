@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Projects — Rob Sylrom Quema</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/projects.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Global Canvas Background -->
+    <canvas id="globalCanvas"></canvas>
+    <div class="glow-effect" id="glowEffect"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-outline"></div>
+        <span class="cursor-text"></span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav visible" id="nav">
+        <div class="nav-logo">
+            <a href="index.html" data-cursor="link">RSQ<span class="accent">.</span></a>
+        </div>
+        <div class="nav-links">
+            <a href="index.html#about" data-cursor="link">About</a>
+            <a href="index.html#work" data-cursor="link">Work</a>
+            <a href="index.html#skills" data-cursor="link">Skills</a>
+            <a href="index.html#contact" data-cursor="link">Contact</a>
+        </div>
+        <div class="nav-menu-btn" id="menuBtn" data-cursor="link">
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-links">
+            <a href="index.html#about" class="mobile-link" data-cursor="link">About</a>
+            <a href="index.html#work" class="mobile-link" data-cursor="link">Work</a>
+            <a href="index.html#skills" class="mobile-link" data-cursor="link">Skills</a>
+            <a href="index.html#contact" class="mobile-link" data-cursor="link">Contact</a>
+        </div>
+    </div>
+
+    <!-- Smooth Scroll Container -->
+    <div class="smooth-scroll" id="smoothScroll">
+        <div class="scroll-content" id="scrollContent">
+
+            <!-- Projects Hero -->
+            <section class="projects-hero">
+                <div class="projects-hero-content">
+                    <a href="index.html" class="back-link" data-cursor="link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                            <path d="M19 12H5M12 19l-7-7 7-7"/>
+                        </svg>
+                        <span>Back Home</span>
+                    </a>
+                    <div class="reveal-text"><span class="projects-hero-label">Complete Portfolio</span></div>
+                    <h1 class="projects-hero-title">
+                        <div class="reveal-text"><span>All</span></div>
+                        <div class="reveal-text"><span>Projects</span></div>
+                    </h1>
+                    <div class="projects-count reveal-text">
+                        <span>Showcasing my work across development, design, video, and photography</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Filter Bar -->
+            <section class="filter-section">
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-filter="all" data-cursor="link">
+                        <span>All Work</span>
+                        <span class="filter-count">16</span>
+                    </button>
+                    <button class="filter-btn" data-filter="web" data-cursor="link">
+                        <span>Web Development</span>
+                        <span class="filter-count">4</span>
+                    </button>
+                    <button class="filter-btn" data-filter="design" data-cursor="link">
+                        <span>Graphic Design</span>
+                        <span class="filter-count">4</span>
+                    </button>
+                    <button class="filter-btn" data-filter="video" data-cursor="link">
+                        <span>Video</span>
+                        <span class="filter-count">4</span>
+                    </button>
+                    <button class="filter-btn" data-filter="photo" data-cursor="link">
+                        <span>Photography</span>
+                        <span class="filter-count">4</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- ======================== -->
+            <!-- WEB DEVELOPMENT         -->
+            <!-- ======================== -->
+            <section class="project-category" id="web-development" data-category="web">
+                <div class="category-label">
+                    <div class="label-line"></div>
+                    <span class="reveal-text"><span>Web Development</span></span>
+                    <div class="label-line"></div>
+                </div>
+                <div class="gallery-grid cols-2">
+                    <div class="gallery-item" data-cursor="view" data-filter-tag="web">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #0f3460, #16213e, #1a1a2e);">
+                            <div class="gallery-overlay"></div>
+                            <div class="gallery-placeholder">&lt;/&gt;</div>
+                            <div class="gallery-glow"></div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Personal Portfolio V2</h3>
+                            <p>React • Tailwind CSS • GSAP</p>
+                            <span class="gallery-year">2024</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-cursor="view" data-filter-tag="web">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #1a1a2e, #0d1b2a, #1b4332);">
+                            <div class="gallery-overlay"></div>
+                            <div class="gallery-placeholder">{ }</div>
+                            <div class="gallery-glow"></div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>E-Commerce Dashboard</h3>
+                            <p>React • Bootstrap • PHP</p>
+                            <span class="gallery-year">2024</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-cursor="view" data-filter-tag="web">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #1b263b, #415a77, #0d1b2a);">
+                            <div class="gallery-overlay"></div>
+                            <div class="gallery-placeholder">⚛</div>
+                            <div class="gallery-glow"></div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Restaurant Website</h3>
+                            <p>React • Tailwind CSS • Responsive</p>
+                            <span class="gallery-year">2023</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-cursor="view" data-filter-tag="web">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #0a0a0a, #1a1a2e, #2d1b69);">
+                            <div class="gallery-overlay"></div>
+                            <div class="gallery-placeholder">◇</div>
+                            <div class="gallery-glow"></div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Landing Page Collection</h3>
+                            <p>HTML/CSS • JavaScript • Bootstrap</p>
+                            <span class="gallery-year">2023</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================== -->
+            <!-- GRAPHIC DESIGN          -->
+            <!-- ======================== -->
+            <section class="project-category" id="graphic-design" data-category="design">
+                <div class="category-label">
+                    <div class="label-line"></div>
+                    <span class="reveal-text"><span>Graphic Design & Layouts</span></span>
+                    <div class="label-line"></div>
+                </div>
+                <div class="gallery-grid cols-3">
+                    <div class="gallery-item tall" data-cursor="view" data-filter-tag="design">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #4a1942, #2d1b69, #1a1a2e);">
+                            <div class="gallery-overlay"></div>
+                            <div class="gallery-placeholder">◎</div>
+                            <div class="gallery-glow"></div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Brand Identity System</h3>
+                            <p>Illustrator • Photoshop</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-cursor="view" data-filter-tag="design">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #1b4332, #0d1b2a, #1a1a2e);">
+                            <div class="gallery-overlay"></div>
+                            <div class="gallery-placeholder">▧</div>
+                            <div class="gallery-glow"></div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Magazine Layout</h3>
+                            <p>InDesign • Photoshop</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-cursor="view" data-filter-tag="design">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #2d1b69, #0f3460, #1a1a2e);">
+                            <div class="gallery-overlay"></div>
+                            <div class="gallery-placeholder">△</div>
+                            <div class="gallery-glow"></div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Event Poster Series</h3>
+                            <p>Photoshop • Illustrator</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item wide" data-cursor="view" data-filter-tag="design">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #1a1a2e, #415a77, #0d1b2a);">
+                            <div class="gallery-overlay"></div>
+                            <div class="gallery-placeholder">⬡</div>
+                            <div class="gallery-glow"></div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Social Media Campaign</h3>
+                            <p>Photoshop • Figma • Illustrator</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================== -->
+            <!-- VIDEO EDITING           -->
+            <!-- ======================== -->
+            <section class="project-category" id="video-editing" data-category="video">
+                <div class="category-label">
+                    <div class="label-line"></div>
+                    <span class="reveal-text"><span>Video & Motion</span></span>
+                    <div class="label-line"></div>
+                </div>
+                <div class="gallery-grid cols-2">
+                    <div class="gallery-item video-item" data-cursor="view" data-filter-tag="video">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #2d1b69, #4a1942, #1a1a2e);">
+                            <div class="gallery-overlay"></div>
+                            <div class="gallery-placeholder">▶</div>
+                            <div class="gallery-glow"></div>
+                            <div class="play-button">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5,3 19,12 5,21"/></svg>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Short Film — "Echoes"</h3>
+                            <p>Premiere Pro • Color Grading</p>
+                            <span class="gallery-duration">3:24</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item video-item" data-cursor="view" data-filter-tag="video">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #0d1b2a, #1b263b, #2d1b69);">
+                            <div class="gallery-overlay"></div>
+                            <div class="gallery-placeholder">▶</div>
+                            <div class="gallery-glow"></div>
+                            <div class="play-button">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5,3 19,12 5,21"/></svg>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Event Recap Video</h3>
+                            <p>Premiere Pro • CapCut</p>
+                            <span class="gallery-duration">2:15</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item video-item" data-cursor="view" data-filter-tag="video">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #1a1a2e, #0f3460, #4a1942);">
+                            <div class="gallery-overlay"></div>
+                            <div class="gallery-placeholder">▶</div>
+                            <div class="gallery-glow"></div>
+                            <div class="play-button">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5,3 19,12 5,21"/></svg>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Product Showcase</h3>
+                            <p>Premiere Pro • After Effects</p>
+                            <span class="gallery-duration">1:45</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item video-item" data-cursor="view" data-filter-tag="video">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #1b4332, #0d1b2a, #1a1a2e);">
+                            <div class="gallery-overlay"></div>
+                            <div class="gallery-placeholder">▶</div>
+                            <div class="gallery-glow"></div>
+                            <div class="play-button">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5,3 19,12 5,21"/></svg>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Travel Vlog Edit</h3>
+                            <p>CapCut • Lightroom</p>
+                            <span class="gallery-duration">4:30</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================== -->
+            <!-- PHOTOGRAPHY             -->
+            <!-- ======================== -->
+            <section class="project-category" id="photography" data-category="photo">
+                <div class="category-label">
+                    <div class="label-line"></div>
+                    <span class="reveal-text"><span>Photography</span></span>
+                    <div class="label-line"></div>
+                </div>
+                <div class="gallery-grid masonry">
+                    <div class="gallery-item photo-item" data-cursor="view" data-filter-tag="photo">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #2d2d2d, #1a1a1a, #0a0a0a); padding-top: 130%;">
+                            <div class="gallery-overlay"></div>
+                            <div class="gallery-placeholder">📷</div>
+                            <div class="gallery-glow"></div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Portrait Series</h3>
+                            <p>Lightroom • Natural Light</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item photo-item" data-cursor="view" data-filter-tag="photo">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #1a1a2e, #0d1b2a, #1b263b); padding-top: 75%;">
+                            <div class="gallery-overlay"></div>
+                            <div class="gallery-placeholder">🌅</div>
+                            <div class="gallery-glow"></div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Landscape Collection</h3>
+                            <p>Lightroom • Golden Hour</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item photo-item" data-cursor="view" data-filter-tag="photo">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #0a0a0a, #1a1a1a, #2d1b69); padding-top: 100%;">
+                            <div class="gallery-overlay"></div>
+                            <div class="gallery-placeholder">📸</div>
+                            <div class="gallery-glow"></div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Event Coverage</h3>
+                            <p>Lightroom • Photoshop</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item photo-item" data-cursor="view" data-filter-tag="photo">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #1b4332, #0d1b2a, #0a0a0a); padding-top: 85%;">
+                            <div class="gallery-overlay"></div>
+                            <div class="gallery-placeholder">🎨</div>
+                            <div class="gallery-glow"></div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Creative Portraits</h3>
+                            <p>Lightroom • Studio</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Back to Home -->
+            <section class="projects-footer-cta">
+                <a href="index.html" class="cta-button large" data-cursor="link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                        <path d="M19 12H5M12 19l-7-7 7-7"/>
+                    </svg>
+                    <span>Back to Home</span>
+                </a>
+                <a href="index.html#contact" class="cta-button large accent-btn" data-cursor="link">
+                    <span>Let's Work Together</span>
+                    <div class="cta-arrow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </div>
+                </a>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-content">
+                    <div class="footer-left">
+                        <span class="footer-logo">RSQ<span class="accent">.</span></span>
+                        <span class="footer-copy">© 2024 Rob Sylrom Quema</span>
+                    </div>
+                    <div class="footer-center">
+                        <span>Designed & Developed with passion</span>
+                    </div>
+                    <div class="footer-right">
+                        <a href="#" class="back-to-top" data-cursor="link" id="backToTop">
+                            <span>Back to top</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                                <path d="M12 19V5M5 12l7-7 7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+    <div class="noise-overlay"></div>
+
+    <script src="js/projects.js"></script>
+</body>
+</html>
